@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "framework": null,
+  "installCommand": "echo 'No dependencies to install'",
+  "buildCommand": "echo 'Static site: no build required'",
+  "outputDirectory": "vercel-site"
+}
